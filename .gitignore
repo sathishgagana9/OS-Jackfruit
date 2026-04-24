@@ -1,0 +1,10 @@
+*.tar.xz
+*.tar.gz
+rootfs*
+venv/
+*.cpio
+vmlinuz*
+*.img
+*.iso
+
+*.tar.xz
